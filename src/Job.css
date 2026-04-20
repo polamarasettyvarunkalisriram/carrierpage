@@ -1,0 +1,136 @@
+.jobs-page {
+  background: #f9f9fb;
+}
+
+.job-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(194, 49, 49, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.job-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Header */
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.salary {
+  color: #6c2bd9;
+  font-weight: 600;
+}
+
+/* Company */
+.company {
+  color: #777;
+  margin: 10px 0;
+}
+
+/* Description */
+.description {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Footer */
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.type {
+  background: #f1f1f1;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* Button */
+.apply-btn {
+  background: #6c2bd9;
+  color: white;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  background: #4b1fa3;
+}
+
+.job-quote {
+  font-style: italic;
+  color: #6c2bd9;
+  font-size: 16px;
+  max-width: 600px;
+  margin: auto;
+}
+/* Container */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* Number buttons */
+.page-number {
+  border: none;
+  background: #6c2bd9;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+  color: white;
+}
+
+/* Hover */
+.page-number:hover {
+  background: black;
+  color: white;
+}
+
+/* Active page */
+.page-number.active {
+  background: #6c2bd9;
+  color: white;
+}
+
+/* Prev/Next */
+.page-btn {
+  border: none;
+  background: #e0e0e0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+.page-btn:hover {
+  background: #6c2bd9;
+  color: white;
+}
+
+/* Disabled */
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.popup-box {
+  max-height: 80vh;   /* limits height to 80% of screen */
+  overflow-y: auto;   /* enables vertical scroll */
+}

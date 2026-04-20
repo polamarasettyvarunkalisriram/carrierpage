@@ -1,0 +1,46 @@
+
+.nav-bg{
+background-color:#6c2bd9;
+}
+.login-btn {
+  background: transparent;
+  border: 1px solid #2d2d2d;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 14px
+}
+.login-btn:hover{
+    background-color: white;
+    color: #6c2bd9;
+}
+
+.popup-box {
+  background: #6c2bd9;
+  padding: 20px;
+  border-radius: 10px;
+  width: 400px;
+  text-align: center;
+}
+input {
+  width: 90%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+.wow-btn {
+  background: #6c2bd9;
+  border: 1px solid black;
+  padding: 7px 18px;
+  margin-top: 3px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.wow-btn:hover {
+  background: #5a21c7;
+  transform: scale(1.05);
+}
